@@ -1,8 +1,6 @@
-Active Directory Automation with PowerShell
+**Active Directory Automation with PowerShell**
 
-
-📌 Project Overview
-
+**Project Overview**
 
 This project automates common Active Directory (AD) administrative tasks using PowerShell, including:
 
@@ -25,8 +23,7 @@ Logging for audit and troubleshooting
 It simulates real-world enterprise AD automation used in system administration environments.
 
 
-⚙️ Technologies Used
-
+**Technologies Used**
 
 Windows Server Active Directory (AD DS)
 
@@ -37,11 +34,10 @@ PowerShell
 CSV data input
 
 
-🚀 Features
+**Features**
 
 
-1. Bulk User Creation
-
+**1. Bulk User Creation**
 
 Creates multiple AD users from a CSV file.
 
@@ -58,8 +54,7 @@ Places users into correct OU
 ![USERS](screenshots/USERS.png)
 
 
-2. Secure Password Handling
-
+**2. Secure Password Handling**
 
 Passwords from CSV are converted to secure strings before AD creation.
 
@@ -76,8 +71,7 @@ Assigns User Principal Name (UPN)
 ![AD_USERS](screenshots/AD_USERS.png)
 
 
-3. Inactive User Detection
-
+**3. Inactive User Detection**
 
 Identifies users who have not logged in within a defined time period (e.g., 30 days).
 
@@ -91,8 +85,7 @@ Identifies users who have not logged in within a defined time period (e.g., 30 d
 ![DISABLE_INACTIVE_USERS](screenshots/DISABLE_INACTIVE_USERS_POWERSHELL.png)
 
 
-4. Reporting System
-
+**4. Reporting System**
 
 Generates CSV reports for inactive users for auditing purposes.
 
@@ -100,8 +93,7 @@ Generates CSV reports for inactive users for auditing purposes.
 ![INACTIVE_USERS_REPORT](screenshots/INACTIVE_USERS_REPORT.png)
 
 
-5. Logging
-
+**5. Logging**
 
 Maintains logs for:
 
@@ -117,8 +109,7 @@ User actions
 ![LOG_FILE](screenshots/LOG_FILE.png)
 
 
-📜 Sample User CSV Format
-
+**Sample User CSV Format**
 
 FirstName,LastName,Username,Password,OU
 
@@ -132,8 +123,7 @@ Jane,Smith,jsmith,P@ssw0rd123,"OU=HR,OU=Account,DC=ravikumar,DC=online"
 Mike,Brown,mbrown,P@ssw0rd123,"OU=IT,OU=Account,DC=ravikumar,DC=online"
 
 
-▶️ How to Run
-
+**How to Run**
 
 1. Open PowerShell as Administrator
 
@@ -159,8 +149,7 @@ cd C:\AD-Automation\scripts
 Get-ADUser -Filter * -SearchBase "OU=Account,DC=ravikumar,DC=online" | Select Name,SamAccountName
 
 
-📊 Example Output
-
+**Example Output**
 
 Name         SamAccountName
 
@@ -180,14 +169,12 @@ Chris Green  cgreen
 ![GET_AD_USERS](screenshots/GET_AD_USERS.png)
 
 
-🔐 Security Notes
-
+**Security Notes**
 
 Execution policy is set temporarily for script execution
 
 
-📌 Key Learnings
-
+**Key Learnings**
 
 Active Directory automation using PowerShell
 
@@ -201,7 +188,7 @@ Real-world IT admin scripting
 Automation of identity lifecycle tasks
 
 
-👨‍💻 Author
+**Author**
 
 
 Ravi Kumar
